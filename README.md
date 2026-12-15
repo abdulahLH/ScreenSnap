@@ -14,4 +14,4 @@ Download the latest **`ScreenSnap.exe`** directly from the [**Releases**](../../
 - **Adaptive Dark/Light UI:** Automatically syncs with your Windows 11 theme and runs quietly in the system tray.
 
 ## 💻 System Requirements
-- Windows 10 / Windows 11 (64-bit)
+- Windows 10 / Windows 11 (64-bit) -
